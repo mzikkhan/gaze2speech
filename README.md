@@ -4,8 +4,6 @@
 
 Gaze2Speech is a real-time, gaze-controlled communication system for people who have lost most or all voluntary movement except control of their eyes (e.g., individuals living with ALS, locked-in syndrome, or other severe motor impairments). A user "traces" a letter shape in the air with their eyes while looking into a camera; the app tracks that gaze trajectory, classifies it as a written character, and speaks it aloud — no touch, switch, or external hardware required beyond a standard camera.
 
-This project was built for [Hack the North](https://hackthenorth.com/) and is inspired directly by my grandmother, who lives with ALS and can no longer communicate through movement or speech, but who can still move her eyes.
-
 ---
 
 ## Table of Contents
