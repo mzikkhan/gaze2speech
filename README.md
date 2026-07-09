@@ -120,7 +120,7 @@ Make sure the following are installed before setting up the project:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/gaze2speech.git
+git clone https://github.com/mzikkhan/gaze2speech.git
 cd gaze2speech
 ```
 
