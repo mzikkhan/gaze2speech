@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "270668931440",
+    "project_id": "gaze2speech-fe8e6",
+    "storage_bucket": "gaze2speech-fe8e6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:270668931440:android:764a7c697240462316efb5",
+        "android_client_info": {
+          "package_name": "com.example.appointment_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwUB1aJFt-bIx28Ohp36uQe8L9cOib8cc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

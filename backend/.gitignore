@@ -1,0 +1,7 @@
+package-lock.json
+extracted_letter.png
+temp_video.mp4
+hcr.pkl
+node_modules/*
+
+backend/controllers/*.json
