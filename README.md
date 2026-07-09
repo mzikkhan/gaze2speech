@@ -274,7 +274,4 @@ This project is licensed under an **All Rights Reserved** license — see [`LICE
 
 ## Acknowledgments
 
-Built for Hack the North. Gaze2Speech exists because of my grandmother, who lives with ALS and can no longer move or speak — but can still move her eyes. This project is for her, and for everyone else who has something to say and no way to say it yet.
-
-**Author:** Mohammad Zaed Iqbal Khan
-[LinkedIn](https://www.linkedin.com/in/zaed-khan-658517230/) · [GitHub](https://github.com/mzikkhan) · zaedkhan2019@gmail.com
+Gaze2Speech exists because of my grandmother, who lives with ALS and can no longer move or speak — but can still move her eyes. This project is for her, and for everyone else who has something to say and no way to say it yet.
